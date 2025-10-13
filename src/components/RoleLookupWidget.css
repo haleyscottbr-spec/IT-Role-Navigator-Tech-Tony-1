@@ -1,0 +1,27 @@
+.role-widget {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.role-widget h2 {
+  text-align: center;
+}
+
+.role-widget select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+.role-details h3 {
+  margin-top: 0;
+}
+
+.role-details ul {
+  padding-left: 20px;
+}

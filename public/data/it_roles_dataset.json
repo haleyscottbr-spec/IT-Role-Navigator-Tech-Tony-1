@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Software Developer",
+    "summary": "Designs, develops, and maintains software applications.",
+    "responsibilities": [
+      "Write clean and efficient code",
+      "Collaborate with cross-functional teams",
+      "Debug and resolve software issues"
+    ],
+    "skills": [
+      "Programming",
+      "Problem-solving",
+      "Version control (Git)"
+    ],
+    "certifications": [
+      "Microsoft Certified: Azure Developer Associate",
+      "Oracle Java Certification"
+    ],
+    "salaryRange": "$70,000 - $120,000"
+  },
+  {
+    "title": "Network Engineer",
+    "summary": "Plans and manages computer networks to ensure reliable connectivity.",
+    "responsibilities": [
+      "Configure and maintain network hardware",
+      "Monitor network performance",
+      "Troubleshoot connectivity issues"
+    ],
+    "skills": [
+      "Networking protocols",
+      "Firewall configuration",
+      "Cisco equipment"
+    ],
+    "certifications": [
+      "Cisco CCNA",
+      "CompTIA Network+"
+    ],
+    "salaryRange": "$65,000 - $110,000"
+  }
+]
